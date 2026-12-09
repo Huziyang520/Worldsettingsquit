@@ -26,7 +26,7 @@ java {
 }
 
 tasks.withType(Jar).configureEach {
-    from(rootProject.file('LICENSE')) {
+    from(rootProject.file('../../LICENSE')) {
         rename { "${it}_${mod_name}" }
     }
 }
